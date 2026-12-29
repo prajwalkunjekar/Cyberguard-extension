@@ -1,0 +1,38 @@
+/* CyberGuard — Mr Robot terminal theme. Dark only. */
+* { box-sizing: border-box; }
+body { width: 400px; margin: 0; background: #000; color: #00ff41; font-family: "JetBrains Mono", "Courier New", monospace; font-size: 13px; line-height: 1.5; }
+header { display: flex; gap: 12px; align-items: center; padding: 14px; border-bottom: 1px solid #00ff41; }
+h1 { font-size: 20px; margin: 0; letter-spacing: 0.5px; }
+.glitch { position: relative; text-shadow: 2px 0 #ff004c, -2px 0 #00e5ff; animation: glitchShift 3s infinite steps(1); }
+@keyframes glitchShift { 0%, 92%, 100% { text-shadow: 2px 0 #ff004c, -2px 0 #00e5ff; } 93% { text-shadow: -3px 0 #ff004c, 3px 0 #00e5ff; transform: translateX(1px); } 96% { text-shadow: 3px 0 #ff004c, -3px 0 #00e5ff; transform: translateX(-1px); } }
+.subtitle { color: #9dffb8; margin: 2px 0 0; font-size: 12px; }
+.greet { color: #888; margin: 0; font-size: 12px; font-style: italic; }
+section { padding: 10px 14px; }
+.divider { text-align: center; color: #00ff41; opacity: 0.85; padding: 6px 0 0; font-size: 12px; }
+.terminal { background: #020702; border: 1px solid #004d1a; padding: 8px; min-height: 54px; white-space: pre-wrap; }
+.verdict { font-size: 18px; font-weight: bold; margin-top: 8px; }
+.verdict.safe { color: #00ff41; }
+.verdict.suspicious { color: #ffb000; }
+.verdict.dangerous { color: #ff2b2b; animation: shake 0.4s infinite alternate; }
+@keyframes shake { from { transform: translateX(-1px); } to { transform: translateX(1px); } }
+.url { word-break: break-all; color: #9dffb8; font-size: 11px; }
+ul { padding-left: 16px; margin: 6px 0; }
+li { margin-bottom: 4px; }
+.stats { display: flex; gap: 10px; }
+.stats > div { flex: 1; border: 1px solid #004d1a; padding: 8px; text-align: center; }
+.stats span { display: block; font-size: 11px; color: #9dffb8; }
+.stats strong { font-size: 20px; }
+.small { color: #9dffb8; font-size: 12px; word-break: break-word; }
+button { background: #000; color: #00ff41; border: 1px solid #00ff41; font-family: inherit; padding: 8px 10px; margin: 6px 4px 6px 0; cursor: pointer; }
+button:hover { background: #003d14; }
+button.primary { background: #00ff41; color: #000; font-weight: bold; width: 100%; }
+input[type="text"], input[type="password"], input[type="url"] { background: #000; color: #00ff41; border: 1px solid #00ff41; font-family: inherit; padding: 8px; width: 100%; }
+.row { display: flex; gap: 6px; align-items: stretch; }
+.row input { flex: 1; }
+.row button { white-space: nowrap; }
+#pwBarWrap { height: 10px; border: 1px solid #004d1a; margin-top: 6px; }
+#pwBar { height: 100%; width: 0%; background: #00ff41; transition: width 0.2s; }
+.toggles label { display: block; margin: 6px 0; cursor: pointer; }
+.warn { border: 2px solid #ffb000; color: #ffb000; padding: 10px; margin: 10px 14px; }
+.hidden { display: none; }
+footer { text-align: center; color: #888; padding: 12px; border-top: 1px solid #004d1a; font-size: 12px; }

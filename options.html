@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CyberGuard Options</title>
+<link rel="stylesheet" href="popup.css">
+<style>body{width:auto;max-width:720px;margin:0 auto;padding:20px} input,textarea{margin:6px 0} textarea{width:100%;height:90px;background:#000;color:#00ff41;border:1px solid #00ff41;font-family:inherit;padding:8px}</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1 class="glitch">For Cipher.Prajwal</h1>
+    <p class="subtitle">CyberGuard — All-in-One Security</p>
+    <p class="greet">Hello, friend. — Options &amp; Stats</p>
+  </div>
+</header>
+
+<div class="divider">---[ STATS ]---</div>
+<section>
+  <div class="stats">
+    <div><span>Sites scanned</span><strong id="statScanned">0</strong></div>
+    <div><span>Threats blocked</span><strong id="statThreats">0</strong></div>
+    <div><span>Trackers blocked</span><strong id="statTrackers">0</strong></div>
+  </div>
+  <button id="resetStats">Reset stats to zero</button>
+  <p id="statsResult" class="small"></p>
+</section>
+
+<div class="divider">---[ SAFE BROWSING API KEY ]---</div>
+<section>
+  <p class="small">Optional. Leave blank and CyberGuard works fully offline with local heuristics. If you paste a key, URLs are also checked against Google Safe Browsing. The key is stored only in chrome.storage on this device.</p>
+  <input id="sbKey" type="password" placeholder="Google Safe Browsing API key (optional)">
+  <button id="saveKey">Save API key</button>
+  <button id="clearKey">Remove key</button>
+  <p id="keyResult" class="small"></p>
+</section>
+
+<div class="divider">---[ CUSTOM BLOCKLIST ]---</div>
+<section>
+  <p class="small">One domain per line, e.g. evil-example.xyz — these hosts will be flagged Dangerous and shown the phishing warning.</p>
+  <textarea id="blocklistInput" placeholder="evil-example.xyz"></textarea>
+  <button id="saveBlocklist">Save blocklist</button>
+  <p id="blocklistResult" class="small"></p>
+  <ul id="blocklistView"></ul>
+</section>
+
+<div class="divider">---[ WHITELIST — TRUSTED SITES ]---</div>
+<section>
+  <p class="small">One domain per line. Whitelisted sites always show Safe and skip phishing warnings and download pauses.</p>
+  <textarea id="whitelistInput" placeholder="example.com"></textarea>
+  <button id="saveWhitelist">Save whitelist</button>
+  <p id="whitelistResult" class="small"></p>
+  <ul id="whitelistView"></ul>
+</section>
+
+<div class="divider">---[ PROTECTIONS ]---</div>
+<section class="toggles">
+  <label><input type="checkbox" id="optTrackers"> Tracker blocking</label>
+  <label><input type="checkbox" id="optPhishing"> Phishing warnings</label>
+  <label><input type="checkbox" id="optMeter"> Password meter on pages</label>
+  <label><input type="checkbox" id="optDownloads"> Download protection</label>
+  <button id="saveToggles">Save protections</button>
+  <p id="toggleResult" class="small"></p>
+</section>
+
+<footer>---<br>For Cipher.Prajwal</footer>
+<script src="options.js"></script>
+</body>
+</html>

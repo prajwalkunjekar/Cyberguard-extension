@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CyberGuard</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <div class="logo" aria-hidden="true">
+    <svg viewBox="0 0 128 128" width="52" height="52" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20 70 Q20 10 64 10 Q108 10 108 70 L118 128 L10 128 Z" fill="#0a0a0a" stroke="#00ff41" stroke-width="3"/>
+      <ellipse cx="64" cy="70" rx="26" ry="25" fill="#000"/>
+      <ellipse cx="52" cy="66" rx="6" ry="4" fill="#00ff41"/>
+      <ellipse cx="76" cy="66" rx="6" ry="4" fill="#00ff41"/>
+    </svg>
+  </div>
+  <div>
+    <h1 class="glitch" data-text="For Cipher.Prajwal">For Cipher.Prajwal</h1>
+    <p class="subtitle">CyberGuard — All-in-One Security</p>
+    <p class="greet">Hello, friend.</p>
+  </div>
+</header>
+
+<div class="divider">---[ SCAN RESULTS ]---</div>
+<section id="scanBox">
+  <div id="scanLines" class="terminal" aria-live="polite"></div>
+  <div id="verdict" class="verdict">Scanning…</div>
+  <div id="siteUrl" class="url"></div>
+  <ul id="reasons"></ul>
+</section>
+
+<div class="divider">---[ PRIVACY ]---</div>
+<section>
+  <div class="stats">
+    <div><span>Privacy score</span><strong id="privacyScore">–</strong></div>
+    <div><span>Trackers blocked</span><strong id="trackerCount">–</strong></div>
+    <div><span>3rd-party cookies</span><strong id="cookieCount">–</strong></div>
+  </div>
+  <div id="trackerList" class="small"></div>
+  <div id="cookiesList" class="small"></div>
+  <button id="clearCookies">Clear third-party cookies</button>
+  <p id="cookieResult" class="small"></p>
+</section>
+
+<div class="divider">---[ SECURITY HEADERS ]---</div>
+<section id="headersBox">
+  <ul id="headersList"></ul>
+  <p id="headersNote" class="small"></p>
+</section>
+
+<div class="divider">---[ PASSWORD TOOLS ]---</div>
+<section>
+  <input id="pwInput" type="password" placeholder="Type a password to check it (never leaves this popup for the strength check)">
+  <div id="pwBarWrap"><div id="pwBar"></div></div>
+  <p id="pwResult" class="small"></p>
+  <button id="checkBreach">Check this password against breaches (HIBP, hash prefix only)</button>
+  <p id="breachResult" class="small"></p>
+  <div class="row">
+    <input id="generatedPw" type="text" readonly placeholder="Generated password appears here">
+    <button id="genPw">Generate strong password</button>
+    <button id="copyPw">Copy</button>
+  </div>
+  <p id="genResult" class="small"></p>
+</section>
+
+<div class="divider">---[ PROTECTIONS ]---</div>
+<section class="toggles">
+  <label><input type="checkbox" id="toggleTrackers"> Tracker blocking</label>
+  <label><input type="checkbox" id="togglePhishing"> Phishing warnings</label>
+  <label><input type="checkbox" id="toggleMeter"> Password meter on pages</label>
+  <label><input type="checkbox" id="toggleDownloads"> Download protection</label>
+</section>
+<button id="scanBtn" class="primary">▶ Scan this page</button>
+<button id="optionsBtn">Open Options &amp; Stats</button>
+
+<div id="downloadWarn" class="warn hidden"></div>
+<div id="blockedDownload" class="small"></div>
+
+<footer>---<br>For Cipher.Prajwal</footer>
+<script src="scanner.js"></script>
+<script src="blocklist.js"></script>
+<script src="common-passwords.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>

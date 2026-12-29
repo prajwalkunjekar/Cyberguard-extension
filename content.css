@@ -1,0 +1,17 @@
+/* CyberGuard content styles — terminal theme, scoped with cg- prefix
+   so it does not restyle the host page. */
+#cg-phishing-overlay { position: fixed !important; inset: 0 !important; z-index: 2147483647 !important; background: #000 !important; color: #00ff41 !important; font-family: "JetBrains Mono", "Courier New", monospace !important; overflow: auto !important; padding: 40px 20px !important; box-sizing: border-box !important; }
+#cg-phishing-overlay .cg-box { max-width: 760px !important; margin: 0 auto !important; border: 2px solid #ff2b2b !important; padding: 24px !important; background: #0a0000 !important; }
+#cg-phishing-overlay .cg-glitch { color: #ff2b2b !important; font-size: 26px !important; font-weight: bold !important; animation: cg-shake 0.4s infinite alternate !important; }
+#cg-phishing-overlay ul { line-height: 1.6 !important; }
+#cg-phishing-overlay .cg-url { word-break: break-all !important; color: #ffb000 !important; }
+#cg-phishing-overlay button { font-family: inherit !important; padding: 10px 16px !important; margin: 8px 8px 8px 0 !important; cursor: pointer !important; border: 1px solid #00ff41 !important; }
+#cg-phishing-overlay .cg-back { background: #00ff41 !important; color: #000 !important; font-weight: bold !important; }
+#cg-phishing-overlay .cg-proceed { background: #000 !important; color: #ff2b2b !important; border-color: #ff2b2b !important; }
+#cg-phishing-overlay .cg-foot { color: #888 !important; font-size: 12px !important; margin-top: 20px !important; }
+@keyframes cg-shake { from { transform: translateX(-2px); } to { transform: translateX(2px); } }
+#cg-http-banner { position: sticky !important; top: 0 !important; z-index: 2147483646 !important; background: #ff2b2b !important; color: #fff !important; font-family: "JetBrains Mono", "Courier New", monospace !important; font-size: 14px !important; padding: 10px 14px !important; }
+#cg-http-banner button { float: right !important; background: transparent !important; border: none !important; color: #fff !important; cursor: pointer !important; font-size: 16px !important; }
+.cg-meter { font-family: "JetBrains Mono", "Courier New", monospace !important; font-size: 12px !important; color: #00ff41 !important; background: #000 !important; border: 1px solid #00ff41 !important; padding: 6px !important; margin-top: 4px !important; max-width: 420px !important; }
+.cg-meter-bar { height: 8px !important; background: #00ff41 !important; width: 0% !important; transition: width 0.2s !important; }
+.cg-meter-label { margin-top: 4px !important; line-height: 1.4 !important; }
