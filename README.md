@@ -62,14 +62,46 @@ safe browsing   : optional, only with your own key in Options
 telemetry       : none
 ```
 
-## `> deploy`
+## `> install_in_chrome`
+
+CyberGuard is not on the Chrome Web Store yet, so install it manually.
+Takes one minute:
 
 ```text
-[1] chrome://extensions
-[2] Developer mode        : ON
-[3] Load unpacked         : select this folder
-[4] pin to toolbar        : badge always visible
+[1] download this repo   : green [ Code ] button -> Download ZIP
+[2] unzip it             : keep the folder anywhere on your PC
+[3] open Chrome          : go to  chrome://extensions
+[4] Developer mode       : turn ON (top-right switch)
+[5] Load unpacked        : click it, select the unzipped folder
+                           (the folder containing manifest.json)
+[6] pin it               : puzzle-piece icon -> pin CyberGuard
 ```
+
+Done. The shield icon sits in your toolbar and the badge shows the
+verdict for every page you open: `✓` safe, `?` suspicious, `!` dangerous.
+
+> Chrome may show a "Disable developer mode extensions" popup on restart.
+> That is normal for unpacked extensions — just close it, keep CyberGuard.
+
+## `> how_to_use`
+
+```text
+browse normally        : every page is scanned automatically
+check a site           : click the CyberGuard icon -> verdict, reasons,
+                         privacy score, trackers, headers
+scan again             : [ Scan this page ] in the popup
+phishing page          : red overlay -> [ Go back to safety ]
+password field         : strength meter appears under the field
+generate a password    : popup -> [ Generate ] -> [ Copy ]
+check a breach         : popup -> enter password -> [ Check ]
+clear trackers' cookies: popup -> [ Clear third-party cookies ]
+risky download         : paused -> popup shows [ Resume ] / [ Cancel ]
+settings + stats       : popup -> [ Open Options & Stats ]
+```
+
+Optional: paste your own Google Safe Browsing API key in Options to add
+Google's threat database on top of the local scanner. Without a key,
+CyberGuard runs fully local and offline.
 
 ## `> stack`
 
