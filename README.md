@@ -3,6 +3,7 @@
 # 🛡️ CYBERGUARD
 
 ### All-in-One Browser Security
+![Cyberguard](assets/Cyberguard-extension.jpg)
 
 ```text
 $ ./cyberguard --shield browser
